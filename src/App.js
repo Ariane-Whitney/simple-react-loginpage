@@ -1,25 +1,18 @@
-import logo from './logo.svg';
+
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
-}
+    <div className='Login'>
+        <h1>Login</h1>
+        <form>
+          <input type="email" placeholder="E-mail" required/>
+          <input type="password" placeholder="Password" required/>
+          <button type="submit">Login</button>
+          <a href="#">Forget Password ?</a>
+        </form>
+      </div>
+    );
+  }
 
 export default App;
